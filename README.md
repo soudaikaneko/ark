@@ -1,1 +1,1 @@
-# ark
+# ARK C Demo\n\nThis workspace now includes a sample C program in moro.c.\n\n## Build and run\n\n### Run without debugging\n\nThe project now uses GCC from MSYS2. You can run the build task directly in VS Code.\n\n1. Open the Command Palette and select Terminal: Run Task....\n2. Choose Run moro.exe.\n\n### Manual compile\n\nIn PowerShell from this folder:\n\n`powershell\n& 'C:\\msys64\\mingw64\\bin\\gcc.exe' -g moro.c -o moro.exe\n.\\moro.exe\n`\n\nIf you want to use Ctrl+F5, make sure the Run moro.exe task runs first and then execute the program from the terminal.
